@@ -1,9 +1,9 @@
 {
   "manifest_version": 3,
   "name": "YourDotInTheSidebar",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "YourDotInTheSidebar in the browser sidebar.",
-  "permissions": ["sidePanel"],
+  "permissions": ["sidePanel", "cookies", "tabs"],
   "host_permissions": ["https://chatgpt.com/*"],
   "action": {
     "default_title": "YourDotInTheSidebar"
