@@ -39,9 +39,5 @@ document.getElementById('loginBtn').addEventListener('click', () => {
 });
 
 document.getElementById('retryBtn').addEventListener('click', reloadDots);
-document.getElementById('reloadBtn').addEventListener('click', reloadDots);
-document.getElementById('openBtn').addEventListener('click', () => {
-  chrome.tabs.create({ url: DOTS_URL });
-});
 
 checkLogin();
