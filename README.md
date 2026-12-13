@@ -1,4 +1,4 @@
-# ChatGPT Dots Sidebar
+# YourDotInTheSidebar Sidebar
 
 Simple MV3 browser extension. Click the toolbar icon to open https://chatgpt.com/dots/ in the side panel.
 
